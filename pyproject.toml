@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skill-safety-checker"
+version = "0.1.0"
+description = "Scan agent skills (SKILL.md folders) for hidden commands, referral links, and data-theft patterns before installing them."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+keywords = ["agent-skills", "claude-code", "codex", "security", "prompt-injection", "mcp"]
+
+[project.scripts]
+skill-safety-check = "skill_safety_checker.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

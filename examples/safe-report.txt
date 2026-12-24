@@ -1,0 +1,7 @@
+Skill Safety Check: examples/safe-skill
+Files scanned: 1
+Safety score: 100/100
+Verdict: NO RED FLAGS FOUND
+Findings: 0 critical, 0 high, 0 medium, 0 low
+
+No red-flag patterns found. Still read SKILL.md yourself before installing - a scanner cannot prove a skill is safe.
